@@ -1,0 +1,7 @@
+name: DataCore
+version: '0.0.0.1'
+main: com.vcore.dataCore.DataCore
+api-version: '1.21'
+load: STARTUP
+authors: [ DNFneca ]
+description: Lyphea
